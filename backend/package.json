@@ -15,7 +15,7 @@
     "backend",
     "nutrition"
   ],
-  "author": "Tushar Kukreti",
+  "author": "Vibhas Apretwar",
   "license": "ISC",
   "dependencies": {
     "bcrypt": "^6.0.0",
